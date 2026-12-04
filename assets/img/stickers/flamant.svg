@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 420" width="220" height="420" role="img" aria-label="Flamant rose en plastique">
+  <!-- Autocollant : contour creme trace avant le remplissage (paint-order) -->
+  <g paint-order="stroke fill" stroke="#FFFCF4" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- socle -->
+    <rect x="62" y="382" width="96" height="22" rx="11" fill="#2FA36B"/>
+
+    <!-- pattes -->
+    <path d="M104 300v86" fill="none" stroke="#FFFCF4" stroke-width="22"/>
+    <path d="M126 300l6 86" fill="none" stroke="#FFFCF4" stroke-width="22"/>
+
+    <!-- corps -->
+    <path d="M62 236c0-36 26-62 60-62s58 24 58 58c0 30-18 52-44 60-18 6-38 4-52-8-14-12-22-30-22-48Z" fill="#FF5FA2"/>
+
+    <!-- aile -->
+    <path d="M96 216c22-10 46-6 60 10 10 12 10 28 0 40-14 16-40 18-58 6 6-20 4-38-2-56Z" fill="#FF3F8E"/>
+
+    <!-- queue -->
+    <path d="M62 226c-16-6-30-2-40 10 12 10 26 14 40 10Z" fill="#FF3F8E"/>
+
+    <!-- cou en S -->
+    <path d="M150 210c-14-26-10-52 8-72 16-18 18-40 6-58" fill="none" stroke="#FF5FA2" stroke-width="30" stroke-linecap="round"/>
+
+    <!-- tete -->
+    <path d="M150 62c0-16 12-28 28-28s28 12 28 26c0 16-12 26-28 26s-28-10-28-24Z" fill="#FF5FA2"/>
+
+    <!-- bec -->
+    <path d="M206 62c10 2 14 12 10 22-4 10-16 16-28 12 4-12 10-26 18-34Z" fill="#141414"/>
+  </g>
+
+  <!-- pattes roses par-dessus le contour -->
+  <path d="M104 300v82" fill="none" stroke="#FF8FBF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M126 300l5 82" fill="none" stroke="#FF8FBF" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- oeil -->
+  <circle cx="180" cy="56" r="7" fill="#141414"/>
+  <circle cx="182.5" cy="53.5" r="2.4" fill="#FFFCF4"/>
+
+  <!-- reflet plastique -->
+  <path d="M84 206c6-16 18-26 34-30" fill="none" stroke="#FFFCF4" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300" width="340" height="300" role="img" aria-label="Platine vinyle">
+  <defs>
+    <linearGradient id="pl-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6E7486"/>
+      <stop offset=".5" stop-color="#3A3F4E"/>
+      <stop offset="1" stop-color="#585E70"/>
+    </linearGradient>
+  </defs>
+
+  <g paint-order="stroke fill" stroke="#FFFCF4" stroke-width="15" stroke-linejoin="round" stroke-linecap="round">
+    <!-- chassis -->
+    <rect x="14" y="52" width="312" height="228" rx="20" fill="url(#pl-metal)"/>
+    <!-- plateau -->
+    <circle cx="140" cy="166" r="96" fill="#1A1C24"/>
+  </g>
+
+  <!-- sillons du vinyle -->
+  <g fill="none" stroke="#3A3D49" stroke-width="2.5">
+    <circle cx="140" cy="166" r="84"/><circle cx="140" cy="166" r="72"/>
+    <circle cx="140" cy="166" r="60"/><circle cx="140" cy="166" r="48"/>
+  </g>
+
+  <!-- etiquette centrale -->
+  <circle cx="140" cy="166" r="34" fill="#F08A2E"/>
+  <circle cx="140" cy="166" r="34" fill="none" stroke="#141414" stroke-width="4"/>
+  <circle cx="140" cy="166" r="6" fill="#1A1C24"/>
+  <path d="M140 140a26 26 0 0 1 22 12" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- reflet sur le vinyle -->
+  <path d="M74 122a96 96 0 0 1 56-38" fill="none" stroke="#FFFCF4" stroke-width="7" stroke-linecap="round" opacity=".28"/>
+
+  <!-- bras de lecture -->
+  <g paint-order="stroke fill" stroke="#FFFCF4" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="286" cy="104" r="22" fill="#8A90A2"/>
+    <path d="M286 104 190 196" fill="none" stroke="#FFFCF4" stroke-width="20"/>
+  </g>
+  <path d="M286 104 190 196" fill="none" stroke="#C9CEDC" stroke-width="9" stroke-linecap="round"/>
+  <rect x="176" y="188" width="26" height="18" rx="5" fill="#FF4D9D" stroke="#141414" stroke-width="4" transform="rotate(-44 189 197)"/>
+  <circle cx="286" cy="104" r="8" fill="#2A2E3A"/>
+
+  <!-- fader -->
+  <g paint-order="stroke fill" stroke="#FFFCF4" stroke-width="11" stroke-linejoin="round">
+    <rect x="258" y="176" width="52" height="86" rx="10" fill="#2A2E3A"/>
+  </g>
+  <rect x="281" y="188" width="6" height="62" rx="3" fill="#0F1116"/>
+  <rect x="266" y="206" width="36" height="16" rx="6" fill="#F08A2E" stroke="#141414" stroke-width="3.5"/>
+
+  <!-- boutons -->
+  <circle cx="52" cy="82" r="11" fill="#FF7A18" stroke="#141414" stroke-width="4"/>
+  <circle cx="86" cy="82" r="11" fill="#35E0E8" stroke="#141414" stroke-width="4"/>
+</svg>
