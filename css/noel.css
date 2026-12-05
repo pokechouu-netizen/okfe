@@ -1,0 +1,78 @@
+/* ==========================================================================
+   OKFE — habillage de Noël (actif jusqu'au 31/12, retire automatiquement)
+   Tout est scope sous html.is-noel : sans la classe, rien ne s'applique.
+   ========================================================================== */
+
+/* ---------- guirlande sous la barre de navigation ---------- */
+.is-noel .noel-garland {
+  position: absolute; left: 0; right: 0; top: 100%; height: 34px;
+  pointer-events: none; overflow: visible;
+}
+.is-noel .noel-garland svg { width: 100%; height: 100%; display: block; }
+.is-noel .noel-garland .bulb { animation: noel-blink 1.6s steps(1) infinite; animation-delay: var(--dl, 0s); }
+@keyframes noel-blink { 50% { opacity: .28; } }
+
+/* ---------- bonnet du pere noel, pose sur le « o » du logo ---------- */
+.is-noel .noel-logo { position: relative; display: inline-block; line-height: 0; }
+.is-noel .noel-logo > img { display: block; }
+.is-noel .noel-hat {
+  position: absolute; pointer-events: none; z-index: 2;
+  /* le « o » occupe 8 %→27 % de la largeur du logo et commence a 28 % de sa hauteur */
+  left: 4.2%; top: -10%; width: 29%; height: auto;
+  transform: rotate(-8deg); transform-origin: 40% 82%;
+  filter: drop-shadow(2px 3px 0 rgba(10, 9, 24, .45));
+}
+
+/* ---------- neige sur la video d'accueil ---------- */
+.is-noel .noel-snow {
+  position: absolute; inset: 0; z-index: 0; pointer-events: none; width: 100%; height: 100%;
+}
+
+/* ---------- stickers de noel semes dans les sections ---------- */
+.is-noel .noel-host { position: relative; }
+.is-noel .noel-stk {
+  position: absolute; z-index: 3; pointer-events: none;
+  width: clamp(54px, 7vw, 112px); height: auto;
+  transform: rotate(var(--r, -8deg));
+  filter: drop-shadow(3px 4px 0 rgba(18, 16, 42, .35));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .is-noel .noel-stk { animation: noel-float 4.5s ease-in-out infinite; animation-delay: var(--dl, 0s); }
+}
+@keyframes noel-float { 50% { transform: translateY(-8px) rotate(calc(var(--r, -8deg) * -1)); } }
+@media (max-width: 640px) { .is-noel .noel-stk { width: 48px; } .is-noel .noel-stk--hide-m { display: none; } }
+
+/* ---------- bulle flottante « programme des fetes » ---------- */
+.is-noel .noel-fab {
+  position: fixed; left: clamp(.6rem, 2vw, 1.4rem); bottom: clamp(.6rem, 2vw, 1.4rem); z-index: 790;
+  display: flex; align-items: center; gap: .55rem;
+  padding: .35rem 1.1rem .35rem .4rem; border-radius: 999px;
+  background: #E60000; color: #FFF6E3; text-decoration: none;
+  border: 3px solid var(--ink, #12102A); box-shadow: 4px 5px 0 var(--ink, #12102A);
+  font-family: var(--display, sans-serif); text-transform: uppercase; letter-spacing: .02em; line-height: 1;
+  transition: transform .2s cubic-bezier(.2,1.6,.4,1);
+}
+.is-noel .noel-fab:hover { transform: translateY(-3px) rotate(-2deg); }
+.is-noel .noel-fab { transition: transform .2s cubic-bezier(.2,1.6,.4,1), opacity .3s; }
+.is-noel .noel-fab.is-off { opacity: 0; transform: translateY(140%); pointer-events: none; }
+.is-noel .noel-fab img { width: 46px; height: 46px; object-fit: contain; background: #F2EADA; border-radius: 50%; padding: 3px; }
+.is-noel .noel-fab small { display: block; font-size: .72em; opacity: .9; margin-top: .2em; }
+@media (prefers-reduced-motion: no-preference) {
+  .is-noel .noel-fab img { animation: noel-wiggle 2.6s ease-in-out infinite; }
+}
+@keyframes noel-wiggle { 0%, 70%, 100% { transform: rotate(0); } 78% { transform: rotate(-12deg); } 86% { transform: rotate(10deg); } }
+
+/* ---------- lien « Noël » dans le menu ---------- */
+.is-noel .nav__links a.nav__noel { color: #FF66C4; display: inline-flex; align-items: center; gap: .35em; }
+.is-noel .noel-santa { width: 1.55em; height: 1.55em; flex: none; margin-top: -.2em; }
+.is-noel .nav__links a.nav__noel::after { background: #E60000; }
+
+/* ---------- bandeau defilant aux couleurs de l'affiche ---------- */
+.is-noel .ticker.noel-ticker { background: #E60000; color: #FFF6E3; }
+.is-noel .ticker.noel-ticker .ticker__row span::after { content: "★"; color: #FF66C4; }
+
+/* le logo d'accueil flotte : le bonnet flotte avec lui */
+.is-noel .hero__logo .noel-logo { animation: logo-float 6s ease-in-out infinite; }
+.is-noel .hero__logo .noel-logo > img { animation: none; }
+@media (prefers-reduced-motion: reduce) { .is-noel .hero__logo .noel-logo { animation: none; } }
+@media (max-width: 640px) { .is-noel .noel-garland { height: 22px; } }

@@ -530,6 +530,7 @@ p  { margin: 0 0 1em; }
   display: flex; align-items: flex-end;
   padding: 0 var(--gut) clamp(6rem, 14vh, 8.5rem);
   cursor: pointer; outline: none;
+  overflow: hidden;            /* la photo zoomee (scale 1.06) ne deborde plus sur la slide voisine */
 }
 .slide:focus-visible .slide__body { box-shadow: 0 0 0 4px var(--accent); }
 .slide__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
