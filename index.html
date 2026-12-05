@@ -18,6 +18,17 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="assets/video/hero-poster.jpg">
 <link rel="stylesheet" href="css/main.css?v=18">
+<link rel="stylesheet" href="css/noel.css?v=1">
+<script>
+/* Noel : on arrive d'abord sur la page des fetes (une fois par visite), jusqu'au 31/12 */
+(function(){try{
+  if(new Date()>=new Date("2027-01-01T00:00:00+01:00"))return;
+  if(location.hash||/[?&]site\b/.test(location.search))return;
+  if(sessionStorage.getItem("okfe-noel"))return;
+  sessionStorage.setItem("okfe-noel","1");location.replace("noel.html");
+}catch(e){}})();
+</script>
+
 
 <script type="application/ld+json">
 {
@@ -932,5 +943,6 @@
 
 <script src="js/main.js?v=18" defer></script>
 <script src="js/discoball.js?v=18" defer></script>
+<script src="js/noel.js?v=1" defer></script>
 </body>
 </html>
