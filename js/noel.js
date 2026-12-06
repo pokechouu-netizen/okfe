@@ -78,24 +78,19 @@
   }
 
   /* ---------- stickers ---------- */
+  /* tuiles de l'affiche posees en coin, hors du texte (ordinateur seulement) */
   var STK = [
-    [".team",   "houx",        "top:1.2rem;right:4%",   "-10deg"],
-    [".bras",   "sucre-orge",  "top:1.5rem;left:2%",    "12deg"],
-    [".bras",   "cadeau",      "bottom:1.5rem;right:3%", "-8deg", 1],
-    [".disco",  "etoile",      "top:1.5rem;right:4%",   "10deg"],
-    [".cab",    "chaussettes", "top:1.2rem;left:3%",    "-12deg"],
-    [".cab",    "sucette",     "bottom:1.5rem;right:2%", "8deg", 1],
-    [".band",   "sapin-deco",  "top:1rem;right:3%",     "6deg"],
-    [".avis",   "bonbon",      "top:1.5rem;left:4%",    "-14deg"],
-    [".avis",   "houx",        "bottom:1rem;right:4%",  "10deg", 1],
-    [".infos",  "cadeau-rose", "top:1.5rem;right:4%",   "8deg"],
-    [".infos",  "hohoho",      "bottom:1.5rem;left:3%", "-6deg", 1]
+    [".bras",  "t15", "top:2rem;right:4%",    "9deg"],
+    [".disco", "t08", "top:2rem;right:4%",    "8deg"],
+    [".cab",   "t32", "top:2rem;right:4%",    "-9deg"],
+    [".band",  "t41", "top:2rem;right:4%",    "7deg"],
+    [".avis",  "t21", "top:2rem;right:4%",    "-7deg"]
   ];
   STK.forEach(function (s, k) {
     var host = $(s[0]); if (!host) return;
     host.classList.add("noel-host");
-    var im = el("img", "noel-stk" + (s[4] ? " noel-stk--hide-m" : ""));
-    im.src = IMG + s[1] + ".webp"; im.alt = ""; im.loading = "lazy"; im.setAttribute("aria-hidden", "true");
+    var im = el("img", "noel-stk");
+    im.src = IMG + "tuiles/" + s[1] + ".webp"; im.alt = ""; im.loading = "lazy"; im.setAttribute("aria-hidden", "true");
     im.style.cssText = s[2] + ";--r:" + s[3] + ";--dl:" + (k * .4) + "s";
     host.appendChild(im);
   });
