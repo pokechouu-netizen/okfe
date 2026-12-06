@@ -32,15 +32,15 @@
 .is-noel .noel-host { position: relative; }
 .is-noel .noel-stk {
   position: absolute; z-index: 3; pointer-events: none;
-  width: clamp(54px, 7vw, 112px); height: auto;
+  width: clamp(64px, 6.5vw, 104px); height: auto; border-radius: 6px;
   transform: rotate(var(--r, -8deg));
-  filter: drop-shadow(3px 4px 0 rgba(18, 16, 42, .35));
+  box-shadow: 4px 5px 0 rgba(18, 16, 42, .55);
 }
 @media (prefers-reduced-motion: no-preference) {
   .is-noel .noel-stk { animation: noel-float 4.5s ease-in-out infinite; animation-delay: var(--dl, 0s); }
 }
 @keyframes noel-float { 50% { transform: translateY(-8px) rotate(calc(var(--r, -8deg) * -1)); } }
-@media (max-width: 640px) { .is-noel .noel-stk { width: 48px; } .is-noel .noel-stk--hide-m { display: none; } }
+@media (max-width: 1000px) { .is-noel .noel-stk { display: none; } }
 
 /* ---------- bulle flottante « programme des fetes » ---------- */
 .is-noel .noel-fab {
